@@ -152,3 +152,5 @@ This project is an educational machine-learning demonstration. Predictions are e
 ---
 
 <p align="center"><sub>Interactive machine-learning inference · CatBoost · Streamlit</sub></p>
+
+<!-- Profile repository ordering refresh: position 13 of 14 -->
